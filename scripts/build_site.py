@@ -28,7 +28,7 @@ SRC = os.path.join(BUILD, 'site-src')
 WEB = os.path.join(ROOT, 'website')
 DD = 'docs/REDCap/Data Dictionary'
 GH = 'https://github.com/eipm/bridge2ai-redcap'
-SITE_URL = 'https://eipm.github.io/bridge2ai-redcap/'
+SITE_URL = 'https://protocols.b2ai-voice.org/'
 
 mode = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in ('build', 'serve') else 'build'
 addr = next((sys.argv[i + 1] for i, a in enumerate(sys.argv) if a == '--addr' and i + 1 < len(sys.argv)), '127.0.0.1:8000')
